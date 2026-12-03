@@ -1,0 +1,16 @@
+bass_gain = 0.65
+high_gain = 0.65
+pulse_gain = 0.7
+smoothing = 9.0
+motion = 1.0
+flash = 0.5
+speed = 1.0
+
+bar_reactivity = 2.3
+background_reactivity = 1.0
+
+bloom_strength = 1.75
+
+
+
+laser_intensity = 1.25

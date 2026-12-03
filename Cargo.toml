@@ -1,0 +1,12 @@
+[package]
+name = "racing_music_viz"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rustfft = "6.4"
+macroquad = "0.4"
+rodio = { version = "0.20", features = ["symphonia-all"] }
+rfd = "0.15"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
